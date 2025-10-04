@@ -1,0 +1,13 @@
+what is chaos engineering?
+  Chaos engineering is the descipline of experiment on a distributed system in order to build confidence in the systems capability to withstand turbulent conditions in prodcitoon.
+
+  people and culture
+  applications
+  platforms
+  infrastructure
+
+  it is a practice
+
+  Principles:
+  1. Build a hypothesis around a steady state behavior.
+  
